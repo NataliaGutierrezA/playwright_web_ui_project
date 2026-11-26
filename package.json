@@ -1,0 +1,31 @@
+{
+  "name": "playwright_web_ui_project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pruebas de DemoQA con Playwright + TypeScript (registro, login y colección de libros)",
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report:html": "playwright show-report",
+    "test:e2e": "playwright test --grep @e2e",
+    "test:demoqa": "playwright test tests/demoqa"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.14.0",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.72.2"
+  }
+}
